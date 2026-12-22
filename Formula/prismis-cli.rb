@@ -3,9 +3,9 @@ class PrismisCli < Formula
 
   desc "Command-line client for a Prismis daemon: manage sources and query content"
   homepage "https://github.com/nickpending/prismis"
-  url "https://github.com/nickpending/prismis/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "945688193151886080dd58c86e83c7da6836895e9f98e757577580d2d17118c0"
-  version "0.11.0"
+  url "https://github.com/nickpending/prismis/archive/refs/tags/v0.11.1.tar.gz"
+  sha256 "57478ee7f4c00f326258c094fd620497c96211164c4ae39cc7209b3c928249d4"
+  version "0.11.1"
   license "MIT"
   head "https://github.com/nickpending/prismis.git", branch: "main"
 
