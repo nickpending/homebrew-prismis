@@ -1,9 +1,9 @@
 class PrismisTui < Formula
   desc "Terminal UI for Prismis, the local-first content prioritization pipeline"
   homepage "https://github.com/nickpending/prismis"
-  url "https://github.com/nickpending/prismis/archive/refs/tags/v0.12.0.tar.gz"
-  sha256 "1f9e22e82f1cdca246fb956e37fca1c2877f7a7fbb6faeb109b02c428b7061b6"
-  version "0.12.0"
+  url "https://github.com/nickpending/prismis/archive/refs/tags/v0.12.1.tar.gz"
+  sha256 "955ca47b9ac83aaaca41ab527c9d349f2fd6e3b7202169f10e3ea72a699b3569"
+  version "0.12.1"
   license "MIT"
   head "https://github.com/nickpending/prismis.git", branch: "main"
 
