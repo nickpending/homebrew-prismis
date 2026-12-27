@@ -1,9 +1,9 @@
 class PrismisDaemon < Formula
   desc "Prismis daemon: fetches content, scores it against your interests, serves the API"
   homepage "https://github.com/nickpending/prismis"
-  url "https://github.com/nickpending/prismis/archive/refs/tags/v0.12.1.tar.gz"
-  sha256 "955ca47b9ac83aaaca41ab527c9d349f2fd6e3b7202169f10e3ea72a699b3569"
-  version "0.12.1"
+  url "https://github.com/nickpending/prismis/archive/refs/tags/v0.13.0.tar.gz"
+  sha256 "0e459d776c68a724e168ac030751fe6548358c343b10e00f39999a2ad95b596d"
+  version "0.13.0"
   license "MIT"
   head "https://github.com/nickpending/prismis.git", branch: "main"
 
